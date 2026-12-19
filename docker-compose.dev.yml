@@ -1,0 +1,66 @@
+# Local infrastructure for the realtime service (messaging and calls).
+#
+#   TURN_SECRET=$(openssl rand -hex 32) docker compose -f docker-compose.dev.yml up -d
+#
+# Postgres and Redis listen on localhost only. coturn must be reachable from phones
+# on your network, so it binds all interfaces. Use the same TURN_SECRET for the
+# realtime service, and set TURN_URLS=turn:<your LAN IP>:3478?transport=udp.
+name: infliq-dev
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: infliq
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${DEV_DB_PASSWORD:-postgres}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - realtime_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "127.0.0.1:6379:6379"
+    volumes:
+      - realtime_redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  coturn:
+    profiles: ["calling"]
+    image: coturn/coturn:4.6
+    ports:
+      - "3478:3478/udp"
+      - "3478:3478/tcp"
+      - "49160-49200:49160-49200/udp"
+    volumes:
+      - ./turn-stun/coturn.conf:/etc/turnserver.conf:ro
+    # Development: no TLS certificates, a small relay port range (Docker Desktop maps ports
+    # one by one), and relaying allowed to your LAN so two phones on the same Wi-Fi can test
+    # relay-only calls. Production keeps private ranges denied.
+    command:
+      - -c
+      - /etc/turnserver.conf
+      - --static-auth-secret=${TURN_SECRET:?Set TURN_SECRET (same value as the realtime service)}
+      - --external-ip=${TURN_EXTERNAL_IP:?Set TURN_EXTERNAL_IP to this machine's LAN IP}
+      - --no-tls
+      - --no-dtls
+      - --min-port=49160
+      - --max-port=49200
+      - --allowed-peer-ip=${TURN_DEV_ALLOWED_PEER_RANGE:-192.168.0.0-192.168.255.255}
+    restart: unless-stopped
+
+volumes:
+  realtime_pg:
+  realtime_redis:

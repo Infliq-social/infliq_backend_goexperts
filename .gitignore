@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.local
+uploads/
+data/pg/
+data/pglite/
+dist/
+coverage/
+*.log

@@ -1,0 +1,691 @@
+[
+  {
+    "id": "demo-sintel-trailer",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "Sintel",
+    "description": "Official trailer for the Blender Foundation fantasy short Sintel. Creative Commons Attribution 3.0.",
+    "category": "Entertainment",
+    "hashtags": [
+      "Animation",
+      "Fantasy"
+    ],
+    "license": "CC BY 3.0",
+    "duration": 52,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": "https://archive.org/services/img/Sintel",
+    "playbackUrl": "https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4",
+    "hlsUrl": null,
+    "renditions": {
+      "720p": "https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4"
+    },
+    "qualities": [
+      "720p"
+    ],
+    "captions": [],
+    "showcaseViews": 2400000,
+    "createdAt": "2010-09-27T00:00:00.000Z",
+    "user": {
+      "id": "channel-blender",
+      "name": "Blender Foundation",
+      "username": "blender",
+      "avatar": "https://archive.org/services/img/Sintel",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-tears-of-steel",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "Tears of Steel",
+    "description": "A science-fiction short from the Blender Foundation, mixing live action and effects. Creative Commons Attribution 3.0.",
+    "category": "Entertainment",
+    "hashtags": [
+      "ScienceFiction",
+      "ShortFilm"
+    ],
+    "license": "CC BY 3.0",
+    "duration": 734,
+    "width": 1280,
+    "height": 534,
+    "thumbnail": "https://archive.org/services/img/tears-of-steel_202601",
+    "playbackUrl": "https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov",
+    "hlsUrl": null,
+    "renditions": {},
+    "qualities": [],
+    "captions": [],
+    "showcaseViews": 1800000,
+    "createdAt": "2012-09-26T00:00:00.000Z",
+    "user": {
+      "id": "channel-blender",
+      "name": "Blender Foundation",
+      "username": "blender",
+      "avatar": "https://archive.org/services/img/Sintel",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-nasa-ai",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "Artificial Intelligence Town Hall",
+    "description": "Hosted by Administrator Bill Nelson and Deputy Administrator Pam Melroy, the Artificial Intelligence Town Hall brought together the NASA experts pioneering and leading the use of AI on Wednesday May 22, 2024. Guests included: AC Charania, Chief Technologist David Salvagnini, Chief Artificial Intelligence Officer Jeff S Public domain. Courtesy of NASA.",
+    "category": "Technology",
+    "hashtags": [
+      "AI",
+      "Technology"
+    ],
+    "license": "Public domain",
+    "duration": 3907,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": "https://images-assets.nasa.gov/video/Artificial Intelligence Town Hall/Artificial Intelligence Town Hall~thumb.jpg",
+    "playbackUrl": "http://images-assets.nasa.gov/video/Artificial Intelligence Town Hall/Artificial Intelligence Town Hall~medium.mp4",
+    "hlsUrl": null,
+    "renditions": {
+      "720p": "http://images-assets.nasa.gov/video/Artificial Intelligence Town Hall/Artificial Intelligence Town Hall~medium.mp4",
+      "360p": "http://images-assets.nasa.gov/video/Artificial Intelligence Town Hall/Artificial Intelligence Town Hall~small.mp4"
+    },
+    "qualities": [
+      "720p",
+      "360p"
+    ],
+    "captions": [],
+    "showcaseViews": 960000,
+    "createdAt": "2024-05-22T00:00:00Z",
+    "user": {
+      "id": "channel-nasa",
+      "name": "NASA",
+      "username": "nasa",
+      "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-nasa-computing",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "NASA to Test Solution for Radiation-Tolerant Computing in Space",
+    "description": "A technology demonstration flying aboard the next delivery for NASA’s CLPS (Commercial Lunar Payload Services) initiative could help mitigate radiation effects on computers in space. Radiation Tolerant Computer, or RadPC, is one of 10 payloads set to be carried to the Moon by the Blue Ghost 1 lunar lander in 2025. Deve Public domain. Courtesy of NASA.",
+    "category": "Technology",
+    "hashtags": [
+      "Computing",
+      "Space"
+    ],
+    "license": "Public domain",
+    "duration": 114,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": "https://images-assets.nasa.gov/video/Dennis Harris RadPC/Dennis Harris RadPC~thumb.jpg",
+    "playbackUrl": "http://images-assets.nasa.gov/video/Dennis Harris RadPC/Dennis Harris RadPC~medium.mp4",
+    "hlsUrl": null,
+    "renditions": {
+      "720p": "http://images-assets.nasa.gov/video/Dennis Harris RadPC/Dennis Harris RadPC~medium.mp4",
+      "360p": "http://images-assets.nasa.gov/video/Dennis Harris RadPC/Dennis Harris RadPC~small.mp4"
+    },
+    "qualities": [
+      "720p",
+      "360p"
+    ],
+    "captions": [],
+    "showcaseViews": 840000,
+    "createdAt": "2025-01-08T00:00:00Z",
+    "user": {
+      "id": "channel-nasa",
+      "name": "NASA",
+      "username": "nasa",
+      "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-nasa-blackhole",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "What is a Black Hole | We Asked a NASA Expert",
+    "description": " We Asked A NASA Expert Social Plan We Asked A NASA Expert Social Plan 100% E12 What exactly is a black hole? Well, they’re not holes at all, rather incredibly dense regions in space with gravity so strong, not even light can escape. There are stellar-mass black holes, which form when massive stars collapse and explode Public domain. Courtesy of NASA.",
+    "category": "Education",
+    "hashtags": [
+      "Science",
+      "Space"
+    ],
+    "license": "Public domain",
+    "duration": 93,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": "https://images-assets.nasa.gov/video/What is a Black Hole/What is a Black Hole~thumb.jpg",
+    "playbackUrl": "http://images-assets.nasa.gov/video/What is a Black Hole/What is a Black Hole~medium.mp4",
+    "hlsUrl": null,
+    "renditions": {
+      "720p": "http://images-assets.nasa.gov/video/What is a Black Hole/What is a Black Hole~medium.mp4",
+      "360p": "http://images-assets.nasa.gov/video/What is a Black Hole/What is a Black Hole~small.mp4"
+    },
+    "qualities": [
+      "720p",
+      "360p"
+    ],
+    "captions": [],
+    "showcaseViews": 720000,
+    "createdAt": "2025-05-06T00:00:00Z",
+    "user": {
+      "id": "channel-nasa",
+      "name": "NASA",
+      "username": "nasa",
+      "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-nasa-solar",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "Where is the Edge of the Solar System?",
+    "description": "Where does the solar system end? It all depends on the criteria you are using. Based on where the planets end, you could say it's Neptune and the Kuiper Belt. If you measure by edge of the sun's magnetic fields, the end is the heliosphere. If you judge by the stopping point of sun's gravitational influence, the solar s Public domain. Courtesy of NASA.",
+    "category": "Education",
+    "hashtags": [
+      "Science",
+      "SolarSystem"
+    ],
+    "license": "Public domain",
+    "duration": 57,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": "https://images-assets.nasa.gov/video/GSFC_20170905_Solar_m12639_System/GSFC_20170905_Solar_m12639_System~thumb.jpg",
+    "playbackUrl": "http://images-assets.nasa.gov/video/GSFC_20170905_Solar_m12639_System/GSFC_20170905_Solar_m12639_System~medium.mp4",
+    "hlsUrl": null,
+    "renditions": {
+      "720p": "http://images-assets.nasa.gov/video/GSFC_20170905_Solar_m12639_System/GSFC_20170905_Solar_m12639_System~medium.mp4",
+      "360p": "http://images-assets.nasa.gov/video/GSFC_20170905_Solar_m12639_System/GSFC_20170905_Solar_m12639_System~small.mp4"
+    },
+    "qualities": [
+      "720p",
+      "360p"
+    ],
+    "captions": [],
+    "showcaseViews": 640000,
+    "createdAt": "2017-09-17T00:00:00Z",
+    "user": {
+      "id": "channel-nasa",
+      "name": "NASA",
+      "username": "nasa",
+      "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-nasa-climate",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "Ask A Climate Scientist - Food Production",
+    "description": "Will climate change drastically reduce our food production, or will it change what we produce? This question was posed to Goddard Space Flight Center's Molly Brown as part of NASA's Ask A Climate Scientist campaign. Public domain. Courtesy of NASA.",
+    "category": "Education",
+    "hashtags": [
+      "Climate",
+      "Science"
+    ],
+    "license": "Public domain",
+    "duration": 114,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": "https://images-assets.nasa.gov/video/GSFC_20130918_AACS_m11356_Food/GSFC_20130918_AACS_m11356_Food~thumb.jpg",
+    "playbackUrl": "http://images-assets.nasa.gov/video/GSFC_20130918_AACS_m11356_Food/GSFC_20130918_AACS_m11356_Food~medium.mp4",
+    "hlsUrl": null,
+    "renditions": {
+      "720p": "http://images-assets.nasa.gov/video/GSFC_20130918_AACS_m11356_Food/GSFC_20130918_AACS_m11356_Food~medium.mp4",
+      "360p": "http://images-assets.nasa.gov/video/GSFC_20130918_AACS_m11356_Food/GSFC_20130918_AACS_m11356_Food~small.mp4"
+    },
+    "qualities": [
+      "720p",
+      "360p"
+    ],
+    "captions": [],
+    "showcaseViews": 510000,
+    "createdAt": "2013-09-18T00:00:00Z",
+    "user": {
+      "id": "channel-nasa",
+      "name": "NASA",
+      "username": "nasa",
+      "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-nasa-webb",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "News Conference on the Engineering of the James Webb Space Telescope",
+    "description": "NASA held a virtual media briefing on Tuesday, Nov. 2, to discuss the engineering of the James Webb Space Telescope, the world’s largest and most powerful space science telescope. Participants discussed how the observatory’s science goals drove its design and previewed the complex series of deployments Webb will comple Public domain. Courtesy of NASA.",
+    "category": "Technology",
+    "hashtags": [
+      "JamesWebb",
+      "Engineering"
+    ],
+    "license": "Public domain",
+    "duration": 3719,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": "https://images-assets.nasa.gov/video/News Conference on the Engineering of the James Webb Space Telescope/News Conference on the Engineering of the James Webb Space Telescope~thumb.jpg",
+    "playbackUrl": "http://images-assets.nasa.gov/video/News Conference on the Engineering of the James Webb Space Telescope/News Conference on the Engineering of the James Webb Space Telescope~medium.mp4",
+    "hlsUrl": null,
+    "renditions": {
+      "720p": "http://images-assets.nasa.gov/video/News Conference on the Engineering of the James Webb Space Telescope/News Conference on the Engineering of the James Webb Space Telescope~medium.mp4",
+      "360p": "http://images-assets.nasa.gov/video/News Conference on the Engineering of the James Webb Space Telescope/News Conference on the Engineering of the James Webb Space Telescope~small.mp4"
+    },
+    "qualities": [
+      "720p",
+      "360p"
+    ],
+    "captions": [],
+    "showcaseViews": 430000,
+    "createdAt": "2021-11-02T00:00:00Z",
+    "user": {
+      "id": "channel-nasa",
+      "name": "NASA",
+      "username": "nasa",
+      "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-nasa-mars",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "Video File: NASA Perseverance Rover to Acquire First Sample",
+    "description": "Video file for media and public use. Final preparations are underway for NASA’s Perseverance rover to collect the first-ever sample of Martian rock for the planned return to Earth. The six-wheeled geologist is searching for a suitable science target in a part of Jezero Crater called the “Cratered Floor Fractured Rough. Public domain. Courtesy of NASA.",
+    "category": "Technology",
+    "hashtags": [
+      "Mars",
+      "Robotics"
+    ],
+    "license": "Public domain",
+    "duration": 342,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": "https://images-assets.nasa.gov/video/JPL-20210721-M2020f-0001-NASAs Perseverance Rover to Acquire First Sample VF/JPL-20210721-M2020f-0001-NASAs Perseverance Rover to Acquire First Sample VF~thumb.jpg",
+    "playbackUrl": "http://images-assets.nasa.gov/video/JPL-20210721-M2020f-0001-NASAs Perseverance Rover to Acquire First Sample VF/JPL-20210721-M2020f-0001-NASAs Perseverance Rover to Acquire First Sample VF~medium.mp4",
+    "hlsUrl": null,
+    "renditions": {
+      "720p": "http://images-assets.nasa.gov/video/JPL-20210721-M2020f-0001-NASAs Perseverance Rover to Acquire First Sample VF/JPL-20210721-M2020f-0001-NASAs Perseverance Rover to Acquire First Sample VF~medium.mp4",
+      "360p": "http://images-assets.nasa.gov/video/JPL-20210721-M2020f-0001-NASAs Perseverance Rover to Acquire First Sample VF/JPL-20210721-M2020f-0001-NASAs Perseverance Rover to Acquire First Sample VF~small.mp4"
+    },
+    "qualities": [
+      "720p",
+      "360p"
+    ],
+    "captions": [],
+    "showcaseViews": 390000,
+    "createdAt": "2021-07-21T00:00:00Z",
+    "user": {
+      "id": "channel-nasa",
+      "name": "NASA",
+      "username": "nasa",
+      "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-nasa-lights",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "Lights of Human Activity Shine in NASA's Image of Earth at Night",
+    "description": "NASA scientists have just released the first new global map of Earth at night since 2012. This nighttime look at our home planet, dubbed the Black Marble, provides researchers with a unique perspective of human activities around the globe. By studying Earth at night, researchers can investigate how cities expand, monit Public domain. Courtesy of NASA.",
+    "category": "Travel",
+    "hashtags": [
+      "Earth",
+      "Cities"
+    ],
+    "license": "Public domain",
+    "duration": 83,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": "https://images-assets.nasa.gov/video/GSFC_20170412_Lights_m12573_EarthAtNight/GSFC_20170412_Lights_m12573_EarthAtNight~thumb.jpg",
+    "playbackUrl": "http://images-assets.nasa.gov/video/GSFC_20170412_Lights_m12573_EarthAtNight/GSFC_20170412_Lights_m12573_EarthAtNight~medium.mp4",
+    "hlsUrl": null,
+    "renditions": {
+      "720p": "http://images-assets.nasa.gov/video/GSFC_20170412_Lights_m12573_EarthAtNight/GSFC_20170412_Lights_m12573_EarthAtNight~medium.mp4",
+      "360p": "http://images-assets.nasa.gov/video/GSFC_20170412_Lights_m12573_EarthAtNight/GSFC_20170412_Lights_m12573_EarthAtNight~small.mp4"
+    },
+    "qualities": [
+      "720p",
+      "360p"
+    ],
+    "captions": [],
+    "showcaseViews": 310000,
+    "createdAt": "2017-04-12T00:00:00Z",
+    "user": {
+      "id": "channel-nasa",
+      "name": "NASA",
+      "username": "nasa",
+      "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-nasa-volcano",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "OUR ALIEN EARTH: The Undersea Volcanoes of Santorini, Greece",
+    "description": "Dive alongside Dr. Richard Camilli and his team as they explore the undersea volcanoes off of the coast of Santorini, Greece. Testing a suite of autonomous underwater vehicles, the team hopes to imbue their robotic explorers with the same scientific reasoning of a human astrobiologist, helping us characterize alien oce Public domain. Courtesy of NASA.",
+    "category": "Travel",
+    "hashtags": [
+      "Ocean",
+      "Exploration"
+    ],
+    "license": "Public domain",
+    "duration": 80,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": "https://images-assets.nasa.gov/video/DOCUMENTARY OUR ALIEN EARTH - UNDERSEA VOLCANOES OF SANTORINI_HD/DOCUMENTARY OUR ALIEN EARTH - UNDERSEA VOLCANOES OF SANTORINI_HD~thumb.jpg",
+    "playbackUrl": "http://images-assets.nasa.gov/video/DOCUMENTARY OUR ALIEN EARTH - UNDERSEA VOLCANOES OF SANTORINI_HD/DOCUMENTARY OUR ALIEN EARTH - UNDERSEA VOLCANOES OF SANTORINI_HD~medium.mp4",
+    "hlsUrl": null,
+    "renditions": {
+      "720p": "http://images-assets.nasa.gov/video/DOCUMENTARY OUR ALIEN EARTH - UNDERSEA VOLCANOES OF SANTORINI_HD/DOCUMENTARY OUR ALIEN EARTH - UNDERSEA VOLCANOES OF SANTORINI_HD~medium.mp4",
+      "360p": "http://images-assets.nasa.gov/video/DOCUMENTARY OUR ALIEN EARTH - UNDERSEA VOLCANOES OF SANTORINI_HD/DOCUMENTARY OUR ALIEN EARTH - UNDERSEA VOLCANOES OF SANTORINI_HD~small.mp4"
+    },
+    "qualities": [
+      "720p",
+      "360p"
+    ],
+    "captions": [],
+    "showcaseViews": 280000,
+    "createdAt": "2024-08-22T00:00:00Z",
+    "user": {
+      "id": "channel-nasa",
+      "name": "NASA",
+      "username": "nasa",
+      "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-nasa-earth",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "Earth from Orbit 2013",
+    "description": "A highlight reel of some of the best images and data visualizations of the planet in 2013 from NASA and partner agency satellites. Public domain. Courtesy of NASA.",
+    "category": "Travel",
+    "hashtags": [
+      "Earth",
+      "Orbit"
+    ],
+    "license": "Public domain",
+    "duration": 228,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": "https://images-assets.nasa.gov/video/GSFC_20140421_EarthOrbit_m11525/GSFC_20140421_EarthOrbit_m11525~thumb.jpg",
+    "playbackUrl": "http://images-assets.nasa.gov/video/GSFC_20140421_EarthOrbit_m11525/GSFC_20140421_EarthOrbit_m11525~medium.mp4",
+    "hlsUrl": null,
+    "renditions": {
+      "720p": "http://images-assets.nasa.gov/video/GSFC_20140421_EarthOrbit_m11525/GSFC_20140421_EarthOrbit_m11525~medium.mp4",
+      "360p": "http://images-assets.nasa.gov/video/GSFC_20140421_EarthOrbit_m11525/GSFC_20140421_EarthOrbit_m11525~small.mp4"
+    },
+    "qualities": [
+      "720p",
+      "360p"
+    ],
+    "captions": [],
+    "showcaseViews": 190000,
+    "createdAt": "2014-04-21T00:00:00Z",
+    "user": {
+      "id": "channel-nasa",
+      "name": "NASA",
+      "username": "nasa",
+      "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-nasa-olympics",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "Olympics on the International Space Station",
+    "description": "The 2024 Olympic Games officially began in Paris, France on July 26, with athletes coming from around the world to compete. Meanwhile, above the world — on our orbiting laboratory, the International Space Station — NASA's astronauts are getting into the Olympic spirit. Check out their training montage from space, follo Public domain. Courtesy of NASA.",
+    "category": "Sports",
+    "hashtags": [
+      "Olympics",
+      "ISS"
+    ],
+    "license": "Public domain",
+    "duration": 133,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": "https://images-assets.nasa.gov/video/Olympics on the International Space Station/Olympics on the International Space Station~thumb.jpg",
+    "playbackUrl": "http://images-assets.nasa.gov/video/Olympics on the International Space Station/Olympics on the International Space Station~medium.mp4",
+    "hlsUrl": null,
+    "renditions": {
+      "720p": "http://images-assets.nasa.gov/video/Olympics on the International Space Station/Olympics on the International Space Station~medium.mp4",
+      "360p": "http://images-assets.nasa.gov/video/Olympics on the International Space Station/Olympics on the International Space Station~small.mp4"
+    },
+    "qualities": [
+      "720p",
+      "360p"
+    ],
+    "captions": [],
+    "showcaseViews": 150000,
+    "createdAt": "2024-07-26T00:00:00Z",
+    "user": {
+      "id": "channel-nasa",
+      "name": "NASA",
+      "username": "nasa",
+      "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-nasa-food",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "Surprisingly STEM: Space Food Scientist",
+    "description": "NASA space food scientist Xulei Wu dishes on what considerations go into preparing food for the astronauts on the International Space Station. Learn how Wu trains astronauts for dining in space and what solutions she and the other food scientists have cooked up to meet the challenges of eating in a microgravity environ Public domain. Courtesy of NASA.",
+    "category": "Lifestyle",
+    "hashtags": [
+      "Food",
+      "STEM"
+    ],
+    "license": "Public domain",
+    "duration": 427,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": "https://images-assets.nasa.gov/video/SS_SpaceFoodScientist_Final_Social/SS_SpaceFoodScientist_Final_Social~thumb.jpg",
+    "playbackUrl": "http://images-assets.nasa.gov/video/SS_SpaceFoodScientist_Final_Social/SS_SpaceFoodScientist_Final_Social~medium.mp4",
+    "hlsUrl": null,
+    "renditions": {
+      "720p": "http://images-assets.nasa.gov/video/SS_SpaceFoodScientist_Final_Social/SS_SpaceFoodScientist_Final_Social~medium.mp4",
+      "360p": "http://images-assets.nasa.gov/video/SS_SpaceFoodScientist_Final_Social/SS_SpaceFoodScientist_Final_Social~small.mp4"
+    },
+    "qualities": [
+      "720p",
+      "360p"
+    ],
+    "captions": [],
+    "showcaseViews": 120000,
+    "createdAt": "2024-01-16T00:00:00Z",
+    "user": {
+      "id": "channel-nasa",
+      "name": "NASA",
+      "username": "nasa",
+      "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-nasa-aviation",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "Celebrating National Aviation Day 2021 | How do you spread your wings?",
+    "description": "In celebration of National Aviation Day, NASA visited The National Mall and asked people how they are going to spread their wings, when they return to the skies. Public domain. Courtesy of NASA.",
+    "category": "Lifestyle",
+    "hashtags": [
+      "Aviation",
+      "Flight"
+    ],
+    "license": "Public domain",
+    "duration": 135,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": "https://images-assets.nasa.gov/video/NHQ20210819ARMD/NHQ20210819ARMD~thumb.jpg",
+    "playbackUrl": "http://images-assets.nasa.gov/video/NHQ20210819ARMD/NHQ20210819ARMD~medium.mp4",
+    "hlsUrl": null,
+    "renditions": {
+      "720p": "http://images-assets.nasa.gov/video/NHQ20210819ARMD/NHQ20210819ARMD~medium.mp4",
+      "360p": "http://images-assets.nasa.gov/video/NHQ20210819ARMD/NHQ20210819ARMD~small.mp4"
+    },
+    "qualities": [
+      "720p",
+      "360p"
+    ],
+    "captions": [],
+    "showcaseViews": 98000,
+    "createdAt": "2021-08-19T00:00:00Z",
+    "user": {
+      "id": "channel-nasa",
+      "name": "NASA",
+      "username": "nasa",
+      "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-nasa-training",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "Crew-2 Astronaut Training - Water Survival Training",
+    "description": "Crew-2 Astronaut Training - Water Survival Training Public domain. Courtesy of NASA.",
+    "category": "Sports",
+    "hashtags": [
+      "Training",
+      "Astronauts"
+    ],
+    "license": "Public domain",
+    "duration": 125,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": "https://images-assets.nasa.gov/video/KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554/KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554~thumb.jpg",
+    "playbackUrl": "http://images-assets.nasa.gov/video/KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554/KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554~medium.mp4",
+    "hlsUrl": null,
+    "renditions": {
+      "720p": "http://images-assets.nasa.gov/video/KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554/KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554~medium.mp4",
+      "360p": "http://images-assets.nasa.gov/video/KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554/KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554~small.mp4"
+    },
+    "qualities": [
+      "720p",
+      "360p"
+    ],
+    "captions": [],
+    "showcaseViews": 76000,
+    "createdAt": "2020-10-01T00:00:00Z",
+    "user": {
+      "id": "channel-nasa",
+      "name": "NASA",
+      "username": "nasa",
+      "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-nasa-business",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "Rae Ann Meyer, Associate Director Marshall Space Flight Center_SB_Message",
+    "description": "Rae Ann Meyer, Associate Director Marshall Space Flight Center Small Business Address Public domain. Courtesy of NASA.",
+    "category": "Business",
+    "hashtags": [
+      "Business",
+      "NASA"
+    ],
+    "license": "Public domain",
+    "duration": 367,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": "https://images-assets.nasa.gov/video/MSFC_Rae_Ann_Meyer_SB_Message_wCC/MSFC_Rae_Ann_Meyer_SB_Message_wCC~thumb.jpg",
+    "playbackUrl": "http://images-assets.nasa.gov/video/MSFC_Rae_Ann_Meyer_SB_Message_wCC/MSFC_Rae_Ann_Meyer_SB_Message_wCC~medium.mp4",
+    "hlsUrl": null,
+    "renditions": {
+      "720p": "http://images-assets.nasa.gov/video/MSFC_Rae_Ann_Meyer_SB_Message_wCC/MSFC_Rae_Ann_Meyer_SB_Message_wCC~medium.mp4",
+      "360p": "http://images-assets.nasa.gov/video/MSFC_Rae_Ann_Meyer_SB_Message_wCC/MSFC_Rae_Ann_Meyer_SB_Message_wCC~small.mp4"
+    },
+    "qualities": [
+      "720p",
+      "360p"
+    ],
+    "captions": [],
+    "showcaseViews": 54000,
+    "createdAt": "2022-06-28T00:00:00Z",
+    "user": {
+      "id": "channel-nasa",
+      "name": "NASA",
+      "username": "nasa",
+      "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-nasa-game",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "Magnolia FIRST Robotics Competition 2026 Laurel MS",
+    "description": "his video derived from a longer product that was use on the Stennis Space Center YouTube page and was edited to a shorter form for the NASA Videographer of the year contest. As students from around the world compete at the FIRST (For Inspiration and Recognition of Science and Technology) Robotics Championship in Housto Public domain. Courtesy of NASA.",
+    "category": "Gaming",
+    "hashtags": [
+      "Robotics",
+      "Competition"
+    ],
+    "license": "Public domain",
+    "duration": 199,
+    "width": 1080,
+    "height": 608,
+    "thumbnail": "https://images-assets.nasa.gov/video/SSC2026m000132_Magnolia FIRST Robotics Competition/SSC2026m000132_Magnolia FIRST Robotics Competition~thumb.jpg",
+    "playbackUrl": "http://images-assets.nasa.gov/video/SSC2026m000132_Magnolia FIRST Robotics Competition/SSC2026m000132_Magnolia FIRST Robotics Competition~medium.mp4",
+    "hlsUrl": null,
+    "renditions": {},
+    "qualities": [],
+    "captions": [],
+    "showcaseViews": 41000,
+    "createdAt": "2026-04-29T00:00:00Z",
+    "user": {
+      "id": "channel-nasa",
+      "name": "NASA",
+      "username": "nasa",
+      "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+      "isVerified": true
+    }
+  },
+  {
+    "id": "demo-nasa-live",
+    "contentClass": "official_demo",
+    "countsAsEngagement": false,
+    "title": "NASA Science Live: To the Moon and Beyond [Episode 1]",
+    "description": "Welcome to the first episode of NASA Science Live, an opportunity for you to come behind-the-scenes and get to know your space agency. In this episode, we discuss the Earth's Moon. It's the 5th largest in the solar system and the only place beyond Earth where humans have set foot. --------To download in higher resoluti Public domain. Courtesy of NASA.",
+    "category": "Podcasts",
+    "hashtags": [
+      "Podcast",
+      "NASA"
+    ],
+    "license": "Public domain",
+    "duration": 1740,
+    "width": 1280,
+    "height": 720,
+    "thumbnail": "https://images-assets.nasa.gov/video/GSFC_20190227_M13153_NSL01/GSFC_20190227_M13153_NSL01~thumb.jpg",
+    "playbackUrl": "http://images-assets.nasa.gov/video/GSFC_20190227_M13153_NSL01/GSFC_20190227_M13153_NSL01~medium.mp4",
+    "hlsUrl": null,
+    "renditions": {
+      "720p": "http://images-assets.nasa.gov/video/GSFC_20190227_M13153_NSL01/GSFC_20190227_M13153_NSL01~medium.mp4",
+      "360p": "http://images-assets.nasa.gov/video/GSFC_20190227_M13153_NSL01/GSFC_20190227_M13153_NSL01~small.mp4"
+    },
+    "qualities": [
+      "720p",
+      "360p"
+    ],
+    "captions": [],
+    "showcaseViews": 33000,
+    "createdAt": "2019-02-27T00:00:00Z",
+    "user": {
+      "id": "channel-nasa",
+      "name": "NASA",
+      "username": "nasa",
+      "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+      "isVerified": true
+    }
+  }
+]
